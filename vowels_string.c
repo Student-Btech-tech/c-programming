@@ -15,6 +15,7 @@ int main() {
             str[i] == 'O' || str[i] == 'U') {
             count++;
         }
+
     }
 
     printf("Total vowels = %d", count);
